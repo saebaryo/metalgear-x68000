@@ -1,0 +1,17 @@
+# 원작 권리 자산 — 절대 금지
+*.rom
+*.bin
+*.mx1
+*.mx2
+*.dat
+
+# 빌드 산출물 / 디스크 이미지
+*.xdf
+*.x
+*.o
+
+# OS / 에디터
+Thumbs.db
+.DS_Store
+*.swp
+*~
