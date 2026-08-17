@@ -28,8 +28,3 @@ Free of charge, non-commercial, not for sale. If you paid for this, you paid
 someone who had no right to charge you.
 
 *Metal Gear* and everything in it belong to Konami.
-
-## Note for the author
-
-`index.html` in this repository is **generated**. Do not edit it here — it is
-overwritten by `make web` in the development workspace. Make changes there.
